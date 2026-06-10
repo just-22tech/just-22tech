@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hello Dear My Friends... and Fuck You 👋
 
-<!--
-**just-22tech/just-22tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Yeah, I know.
 
-Here are some ideas to get you started:
+That's a weird way to start a README.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+But I'm weird too, so it feels fair.
+
+Welcome to my little corner of GitHub, where half of the projects are experiments, some are unfinished, and a few somehow work better than expected.
+
+## About Me
+
+* Student trying to learn new things.
+* Interested in tech, Linux, coding, and random projects.
+* Professional bug creator.
+* Occasionally fixes the bugs I create.
+
+## What You'll Find Here
+
+* College projects
+* Random experiments
+* Scripts that solve very specific problems
+* Things I made because I was bored at 2 AM
+
+## Philosophy
+
+"If it works, don't touch it."
+
+"If it doesn't work, touch everything."
+
+## Warning
+
+The code in this profile may contain:
+
+* Questionable decisions
+* Strange comments
+* Overconfidence
+* Last-minute fixes
+
+## Final Words
+
+Thanks for visiting.
+
+If you're here to learn something, good luck.
+
+If you're here to judge my code, please remember that I wrote most of it while fighting sleep.
+
+Have a nice day. 🚀
