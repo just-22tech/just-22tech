@@ -1,44 +1,33 @@
-# Hello Dear My Friends... and Fuck You 👋
+# Hello and Welcome! 👋
 
-Yeah, I know.
-
-That's a weird way to start a README.
-
-But I'm weird too, so it feels fair.
-
-Welcome to my little corner of GitHub, where half of the projects are experiments and some are unfinished.
+Welcome to my little corner of GitHub. Here you will find a collection of my projects, experiments, and learnings.
 
 ## About Me
 
-* Student trying to learn new things.
-* Interested in tech, Linux, coding, and random projects.
+* Student constantly learning new technologies.
+* Interested in tech, Linux, software development, and exploring new ideas.
 
 ## What You'll Find Here
 
-* College projects
-* Random experiments
-* Scripts that solve very specific problems
+* Academic projects
+* Technical experiments
+* Problem-solving scripts
 
 ## Philosophy
 
-"If it works, don't touch it."
+"Continuous learning and iterative improvement."
 
-"If it doesn't work, delete"
+## Notice
 
-## Warning
+The code in this profile may reflect my learning journey and contain:
 
-The code in this profile may contain:
-
-* Questionable decisions
-* Strange comments
-* Ai code
+* Experimental approaches
+* AI-assisted code
 
 ## Final Words
 
 Thanks for visiting.
 
-If you're here to learn something, good luck.
+If you're here to learn something or review my code, I welcome constructive feedback as I am always looking to improve.
 
-If you're here to judge my code, please remember that I wrote most of it while boared.
-
-Have a nice day. 🚀
+Have a great day! 🚀
